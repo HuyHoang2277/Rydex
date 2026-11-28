@@ -1,0 +1,28 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# OS & IDEs
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+*.swp
+*.log
+
+# Backend (Java / Maven)
+be/target/
+be/.mvn/timing.properties
+be/.mvn/wrapper/maven-wrapper.jar
+
+# Frontend (Node / Vite)
+fe/node_modules/
+fe/dist/
+fe/.vite/
+fe/coverage/
+
+# Mobile (future)
+mobile/node_modules/
+mobile/.expo/
